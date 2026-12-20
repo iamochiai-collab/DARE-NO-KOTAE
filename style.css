@@ -244,3 +244,8 @@ table.sc tr.lead td{color:var(--sea-dark)}
 .mode .ic img{width:54px;height:54px;object-fit:contain}
 .hero-img{display:block;max-width:260px;width:70%;margin:0 auto 8px}
 .logo-img{display:block;max-width:320px;width:86%;margin:0 auto}
+
+/* ---------- ダブルタップで拡大しない（スマホ） ---------- */
+html,body{touch-action:manipulation}
+button,a,label,select,input,textarea,[role="button"]{touch-action:manipulation}
+button,[role="button"]{-webkit-user-select:none;user-select:none}
